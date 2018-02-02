@@ -62,7 +62,9 @@ To function properly, TA-macvendor requires the following software:
 
 ### Installation
 
-Simply install this app on your search head/s.
+Simply install this app on your search head/s. 
+
+N.B. If you receive an error from the indexer servers in a search when using the lookup immediately after installation of the app, please wait a few minutes for bundle replication then the error will disappear.
 
 ### Configuration
 
